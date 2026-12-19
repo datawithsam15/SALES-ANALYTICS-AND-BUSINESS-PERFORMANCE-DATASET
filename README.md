@@ -18,7 +18,7 @@ This project focuses on analyzing sales data to uncover meaningful business insi
   
 -  Identify high-value customers based on their total sales contribution.
 
--  -  ## PROBLEM STATEMENT
+     ## PROBLEM STATEMENT
 
 # KPI(key performance indicators)
 
